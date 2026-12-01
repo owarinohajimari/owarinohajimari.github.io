@@ -18,7 +18,7 @@
     { key: 'poyo', title: 'ﾎﾟﾖ吉', subtitle: 'Design / Staff', roman: 'POYOKICHI' },
     { key: 'tsuyoshi', title: 'つよし', subtitle: 'Music', roman: 'TSUYOSHI' },
     { key: 'daiki', title: 'DAIKI', subtitle: 'Music' },
-    { key: 'aomine', title: 'Aomine', subtitle: 'Mixing Engineer / Sound Design', roman: 'AOMINE' },
+    { key: 'aomine', title: 'Aomine', subtitle: 'Mixing Engineer / Sound Design' },
     { key: 'seki', title: 'セキ', subtitle: 'Office staff / Design / Movie', roman: 'SEKI' }
   ];
 
