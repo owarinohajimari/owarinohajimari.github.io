@@ -1,26 +1,10 @@
 (() => {
   'use strict';
-  // Data is loaded from the original links.js, preserving every existing URL.
-  const groups = window.OWAHAJI_LINKS || {};
+  const site = window.OWAHAJI_SITE || {};
 
   // Preserve existing member order and links; no decorative art or ranking numbers.
-  const liver = [
-    { key: 'nehan', title: '涅槃', subtitle: 'Liver', roman: 'NEHAN' },
-    { key: 'sui', title: '翠', subtitle: 'Liver', roman: 'SUI' },
-    { key: 'mii', title: '昼風みぃ', subtitle: 'Liver / Illustration', roman: 'HIRUKAZE MII' },
-    { key: 'luu', title: '夜風るぅ', subtitle: 'Liver', roman: 'YORUKAZE LUU' },
-    { key: 'necology', title: '猫路地', subtitle: 'Liver', roman: 'NECOLOGY' }
-  ];
-
-  const staff = [
-    { key: 'takase', title: '高世 圭', subtitle: 'Music / Design / Movie', roman: 'TAKASE KEI' },
-    { key: 'kuhara', title: 'くはらはく', subtitle: 'Illustration', roman: 'KUHARA HAKU' },
-    { key: 'poyo', title: 'ﾎﾟﾖ吉', subtitle: 'Design / Staff', roman: 'POYOKICHI' },
-    { key: 'tsuyoshi', title: 'つよし', subtitle: 'Music', roman: 'TSUYOSHI' },
-    { key: 'daiki', title: 'DAIKI', subtitle: 'Music' },
-    { key: 'aomine', title: 'Aomine', subtitle: 'Mixing Engineer / Sound Design' },
-    { key: 'seki', title: 'セキ', subtitle: 'Office staff / Design / Movie', roman: 'SEKI' }
-  ];
+  const liver = site.liver || [];
+  const staff = site.staff || [];
 
   const ns = (tag, className, text) => {
     const el = document.createElement(tag);
@@ -79,7 +63,7 @@
     details.append(title);
     row.append(details);
 
-    const items = (groups[person.key] || []).filter(valid);
+    const items = (person.links || []).filter(valid);
     if (items.length) {
       const social = ns('div', 'person-social');
       items.forEach(item => social.append(createLink(item)));
@@ -100,7 +84,7 @@
     const root = document.getElementById('official-links');
     if (!root) return;
     const fragment = document.createDocumentFragment();
-    (groups.official || []).filter(valid).forEach(item => {
+    (site.official || []).filter(valid).forEach(item => {
       const a = ns('a', 'official-link');
       a.href = item.url;
       a.target = '_blank';
