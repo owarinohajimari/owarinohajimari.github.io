@@ -1,4 +1,8 @@
 window.OWAHAJI_LINKS = {
+  aomine: [
+    { name: "X", meta: "AOMINE", url: "https://x.com/Mine_musiclyric" },
+    { name: "REALITY", meta: "LIVE", url: "https://reality.app/profile/bef1acf5?adj_t=8ogcewh_z9yhix5" }
+  ],
   official: [
     { name: "X", meta: "OWARI NO HAJIMARI.", url: "https://x.com/OWA___HAJI___" },
     { name: "YouTube", meta: "VIDEO", url: "https://www.youtube.com/@owahaji_official" },
